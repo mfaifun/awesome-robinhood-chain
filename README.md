@@ -27,6 +27,7 @@
 - `[live]` **[Uniswap](https://uniswap.org)** — live on Robinhood Chain from day one.
 - `[live]` **[1inch](https://1inch.io)** — DEX aggregator routing across pools.
 - `[beta]` **[Lighter](https://lighter.xyz)** — orderbook-style trading for Stock Tokens.
+- `[live]` **[BaseDEX](https://basedex.net)** — non-custodial spot DEX and live charting terminal supporting Robinhood Chain.
 
 ## Oracles & Data
 
